@@ -30,6 +30,7 @@ export default function App() {
         busy={auth.busy || deletion.clearing}
         onSignOut={() => auth.signOut(form.reset)}
       />
+
       <main className="page">
         <Intro today={calendar.today} />
         {error && (
