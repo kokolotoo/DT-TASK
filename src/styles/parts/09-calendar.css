@@ -1,0 +1,40 @@
+.calendar-footer {
+  display: flex;
+  gap: 22px;
+  padding-top: 20px;
+  color: #a5aea7;
+  font-size: 11px;
+}
+
+.calendar-footer span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.calendar-footer i {
+  height: 8px;
+  width: 8px;
+  background: #358365;
+  border-radius: 3px;
+}
+
+.calendar-footer span:last-child i {
+  border-radius: 50%;
+  background: #a9daba;
+}
+
+.clear-month-button {
+  margin-top: 20px;
+  padding: 10px 12px;
+  border: 1px solid #edc9c4;
+  border-radius: 8px;
+  background: #fff;
+  color: #a3433c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.clear-month-button:hover:not(:disabled) {
+  background: #fff0ee;
+}

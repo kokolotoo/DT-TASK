@@ -1,0 +1,65 @@
+@media (max-width:850px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width:850px) {
+  .day-card {
+    min-height: 450px;
+  }
+}
+
+@media (max-width:850px) {
+  .page {
+    padding-top: 40px;
+  }
+}
+
+@media (max-width:850px) {
+  .topbar {
+    padding: 0 32px;
+  }
+}
+
+@media (max-width:520px) {
+  .topbar {
+    height: 64px;
+    padding: 0 18px;
+  }
+}
+
+@media (max-width:520px) {
+  .topbar-note {
+    display: none;
+  }
+}
+
+@media (max-width:520px) {
+  .account span {
+    max-width: 130px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width:520px) {
+  .page {
+    padding: 32px 14px 24px;
+  }
+}
+
+@media (max-width:520px) {
+  .intro {
+    align-items: start;
+    gap: 12px;
+  }
+}
+
+@media (max-width:520px) {
+  .intro-copy {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}

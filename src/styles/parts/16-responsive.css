@@ -1,0 +1,64 @@
+@media (max-width:520px) {
+  .today-badge {
+    padding: 10px;
+    min-width: 96px;
+  }
+}
+
+@media (max-width:520px) {
+  .today-badge strong {
+    font-size: 12px;
+  }
+}
+
+@media (max-width:520px) {
+  .calendar-card,.day-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width:520px) {
+  .calendar-card h2 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width:520px) {
+  .date-cell {
+    height: 65px;
+    padding: 5px;
+    gap: 5px;
+  }
+}
+
+@media (max-width:520px) {
+  .date-number {
+    width: 23px;
+    height: 23px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width:520px) {
+  .task-marker {
+    font-size: 9px;
+  }
+}
+
+@media (max-width:520px) {
+  .marker-label {
+    display: none;
+  }
+}
+
+@media (max-width:520px) {
+  .calendar-footer {
+    gap: 12px;
+  }
+}
+
+@media (max-width:520px) {
+  .day-card {
+    min-height: 420px;
+  }
+}

@@ -1,0 +1,13 @@
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0,1.8fr) minmax(310px,1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.calendar-card,.day-card {
+  background: white;
+  border: 1px solid #e9eee8;
+  border-radius: 16px;
+  box-shadow: 0 7px 30px #35473a08;
+}

@@ -1,0 +1,13 @@
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: #bcc5bd;
+  margin-top: 30px;
+  font-size: 9px;
+}
+
+.footer-dot {
+  color: #83c9a1;
+  margin: 0 5px;
+  font-size: 7px;
+}

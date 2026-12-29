@@ -1,0 +1,64 @@
+.page {
+  max-width: 1300px;
+  margin: auto;
+  padding: 62px 32px 28px;
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 37px;
+}
+
+.eyebrow {
+  color: #76a891;
+  margin: 0 0 12px;
+}
+
+h1,h2,p {
+  margin-top: 0;
+}
+
+h1,h2 {
+  font-family: Manrope,sans-serif;
+}
+
+h1 {
+  font-size: clamp(32px,4vw,47px);
+  letter-spacing: -2.3px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.intro-copy {
+  font-size: 15px;
+  color: #89968e;
+  margin: 0;
+}
+
+.today-badge {
+  background: #e8f4ec;
+  border: 1px solid #d8ecdf;
+  border-radius: 12px;
+  padding: 13px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 125px;
+}
+
+.today-badge span {
+  font-size: 9px;
+  color: #8ab39c;
+}
+
+.today-badge strong {
+  font-size: 15px;
+  color: #3b7657;
+  text-transform: capitalize;
+}
+
+.app-alert {
+  margin-bottom: 18px;
+}

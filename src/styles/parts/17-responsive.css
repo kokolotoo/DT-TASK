@@ -1,0 +1,5 @@
+@media (max-width:520px) {
+  footer span:last-child {
+    display: none;
+  }
+}

@@ -1,0 +1,62 @@
+.topbar {
+  height: 76px;
+  border-bottom: 1px solid #e8ebe5;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(6%,calc((100vw - 1300px)/2));
+}
+
+.brand {
+  font-family: Manrope,sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -.7px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  background: #b9e6d1;
+  color: #1d6b4c;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.brand-accent,.intro h1 span {
+  color: #69b993;
+}
+
+.topbar-note,.eyebrow,.today-badge span,.progress-info,.task-form label,footer {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.35px;
+}
+
+.topbar-note {
+  color: #a1aaa2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  height: 7px;
+  width: 7px;
+  background: #7ecba4;
+  border-radius: 50%;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #718177;
+  font-size: 12px;
+}

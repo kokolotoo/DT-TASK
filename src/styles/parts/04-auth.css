@@ -1,0 +1,44 @@
+.auth-card {
+  max-width: 520px;
+  margin: 20px auto 80px;
+  padding: 45px 30px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e9eee8;
+  border-radius: 16px;
+  box-shadow: 0 7px 30px #35473a08;
+}
+
+.auth-card h2 {
+  margin-bottom: 12px;
+}
+
+.auth-card p:not(.eyebrow) {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #89968e;
+}
+
+.auth-card small {
+  display: block;
+  color: #9aa99e;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 18px;
+}
+
+.google-button {
+  background: #318361;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 13px 20px;
+  margin-top: 10px;
+}
+
+.google-button span {
+  font-size: 15px;
+  margin-right: 8px;
+}

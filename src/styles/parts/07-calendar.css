@@ -1,0 +1,66 @@
+.calendar-card {
+  padding: 27px;
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 29px;
+}
+
+.card-heading .eyebrow,.day-heading .eyebrow {
+  margin-bottom: 7px;
+}
+
+h2 {
+  font-size: 23px;
+  letter-spacing: -.8px;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.month-controls {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.today-button,.arrow-button {
+  background: #fff;
+  border: 1px solid #e6ece5;
+  color: #65756b;
+  border-radius: 8px;
+  height: 35px;
+}
+
+.today-button {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0 13px;
+  margin-right: 3px;
+}
+
+.arrow-button {
+  width: 35px;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.today-button:hover,.arrow-button:not(:disabled):hover {
+  background: #f1f8f3;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7,minmax(0,1fr));
+}
+
+.weekdays {
+  text-align: center;
+  color: #a0aba3;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0 0 12px;
+}

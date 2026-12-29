@@ -1,0 +1,25 @@
+.task-author {
+  font-size: 11px;
+  color: #718177;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.task-row.done .task-title {
+  text-decoration: line-through;
+  color: #a5afa8;
+}
+
+.delete-button {
+  background: none;
+  border: 0;
+  color: #a3433c;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 4px;
+}
+
+.delete-button:hover:not(:disabled) {
+  color: #792b27;
+}
